@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Windows XP Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div id="boot">
+  <div class="boot-content">
+    <img src="images/windows_xp.png" alt="Windows XP Logo">
+    <div class="loader">
+      <div class="progress-bar"></div>
+    </div>
+    <p>Starting Tariro Blessing Musiringofa Portfolio...</p>
+  </div>
+</div>
+
+<!-- DESKTOP -->
+<div id="desktop" class="hidden">
+  
+  <div class="wallpaper"></div>
+
+ 
+  <div class="icon" id="my-computer" onclick="openWindow('my-computer')">
+    <img src="images/my computer.png" alt="My Computer">
+    <span>My Computer</span>
+  </div>
+  <div class="icon" id="recycle-bin" onclick="openWindow('recycle-bin')">
+    <img src="images/recycle.png" alt="Recycle Bin">
+    <span>Recycle Bin</span>
+  </div>
+  <div class="icon" id="about-me" onclick="openWindow('about')">
+    <img src="images/dev.png" alt="About Me">
+    <span>About Me</span>
+  </div>
+  <div class="icon" id="projects" onclick="openWindow('projects')">
+    <img src="images/folder.png" alt="Projects">
+    <span>Projects</span>
+  </div>
+  <div class="icon" id="contact" onclick="openWindow('contact')">
+    <img src="images/contact.png" alt="Contact">
+    <span>Contact</span>
+  </div>
+  <div class="icon" id="curriculum" onclick="window.open('images/cv.pdf')">
+    <img src="images/folder.png" alt="Curriculum">
+    <span>Curriculum</span>
+  </div>
+
+  <!-- Start Menu -->
+  <div id="start-menu" class="hidden">
+    <div class="start-header">
+      <img src="images/Cover.jpg" alt="User">
+      Blessing
+    </div>
+    <ul>
+      <li onclick="openWindow('about')"><img src="images/dev.png" alt=""> About Me</li>
+      <li onclick="openWindow('projects')"><img src="images/folder.png" alt=""> Projects</li>
+      <li onclick="openWindow('contact')"><img src="images/contact.png" alt=""> Contact</li>
+      <li onclick="window.open('images/cv.pdf')"><img src="images/folder.png" alt=""> Curriculum</li>
+      <li onclick="shutdown()"><img src="images/shutdown.png" alt=""> Shut Down</li>
+    </ul>
+  </div>
+
+  <!-- Taskbar -->
+  <div id="taskbar">
+    <button id="start-btn">
+      <img src="images/windows_xp.png" alt="Start" width="16" height="16">
+      Start
+    </button>
+    <div id="taskbar-apps"></div>
+    <div id="tray">
+      <span id="clock"></span>
+    </div>
+  </div>
+
+  <!-- WINDOWS -->
+  <div class="window hidden" id="my-computer">
+    <div class="title-bar" onmousedown="dragMouseDown(event, this)">
+      My Computer
+      <div class="window-controls">
+        <button onclick="minimizeWindow('my-computer')">─</button>
+        <button onclick="closeWindow('my-computer')">✖</button>
+      </div>
+    </div>
+    <div class="window-body">
+      <p>Welcome to my portfolio computer!</p>
+      <p>Double-click icons to explore.</p>
+    </div>
+  </div>
+
+  <div class="window hidden" id="recycle-bin">
+    <div class="title-bar" onmousedown="dragMouseDown(event, this)">
+      Recycle Bin
+      <div class="window-controls">
+        <button onclick="minimizeWindow('recycle-bin')">─</button>
+        <button onclick="closeWindow('recycle-bin')">✖</button>
+      </div>
+    </div>
+    <div class="window-body">
+      <p>The Recycle Bin is empty.</p>
+      <p>Items deleted from the desktop will appear here.</p>
+    </div>
+  </div>
+
+  <div class="window hidden" id="about">
+    <div class="title-bar" onmousedown="dragMouseDown(event, this)">
+      About Me
+      <div class="window-controls">
+        <button onclick="minimizeWindow('about')">─</button>
+        <button onclick="closeWindow('about')">✖</button>
+      </div>
+    </div>
+    <div class="window-body">
+      <h2>Hello, I'm Blessing</h2>
+      <p>I build websites, apps, and creative digital experiences.</p>
+      <p>Passionate about technology and design.</p>
+    </div>
+  </div>
+
+  <div class="window hidden" id="projects">
+    <div class="title-bar" onmousedown="dragMouseDown(event, this)">
+      My Projects
+      <div class="window-controls">
+        <button onclick="minimizeWindow('projects')">─</button>
+        <button onclick="closeWindow('projects')">✖</button>
+      </div>
+    </div>
+    <div class="window-body">
+      <ul>
+        <li>Portfolio Website</li>
+        <li>Mobile App Development</li>
+        <li>Web Design Projects</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="window hidden" id="contact">
+    <div class="title-bar" onmousedown="dragMouseDown(event, this)">
+      Contact Me
+      <div class="window-controls">
+        <button onclick="minimizeWindow('contact')">─</button>
+        <button onclick="closeWindow('contact')">✖</button>
+      </div>
+    </div>
+    <div class="window-body">
+      <p>Email: blessing@example.com</p>
+      <p>LinkedIn: /in/blessing</p>
+      <p>GitHub: github.com/blessing</p>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
